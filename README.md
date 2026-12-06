@@ -1,49 +1,45 @@
-# Hello, I'm Ahmed Al-zeqri 👋
+<!-- @format -->
 
-## I am a front end developer with experience building web applications and responsive stunning websites. I have a passion for making websites that are as simple as and easy to use as possible, without taking away from their functionality.
+# Alslam Alaikum, I'm Ahmed Al-Zeqri 👋
 
-- 👯 I look forward to collaborating with other developers to sharpen and to learn new skills.
+### Frontend developer expanding into full-stack web development
 
-### Connect with me:
+**Connect with me:**
 
-<p>
- <a href="https://twitter.com/A_Zagri" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/ahmed-al-zeqri-2b1621196/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-<br />
+[![X (Twitter)](https://img.shields.io/badge/X_%28Twitter%29-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/A_Zagri)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zeqri/)
 
-## [My Portfolio](https://alzeqri1997.github.io/zeqri/) 
+I build responsive web applications with React, Next.js, Vue and TypeScript. My experience includes remote team collaboration, translating Figma designs into working interfaces, integrating REST APIs, and building Arabic RTL and multilingual experiences.
 
-### Languages and Tools:
+More recently, I contributed PHP/Laravel API changes and business rules at Ethaaf with Claude Code assistance. I'm interested in full-stack web development and AI-powered products, building on my frontend experience.
 
+## What I work with
 
+- **Frontend:** React, Next.js, Vue 3, TypeScript, JavaScript, HTML, CSS, Sass and Tailwind CSS.
+- **APIs and state:** REST API integration, Redux, Pinia and Vuex.
+- **Backend contributions:** PHP/Laravel, with Claude Code assistance.
+- **Project stack experience:** PostgreSQL, Prisma, tRPC and Clerk Auth.
+- **Delivery and collaboration:** Git, GitHub, code reviews, Figma, Jira and Scrum.
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+## Selected work
 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+### [Arab Vibe](https://github.com/alzeqri1997/arab-vibe)
 
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
+A multilingual AI-powered website-builder interface built with Next.js and TypeScript. My work included authentication and session management, responsive interaction flows, Arabic RTL support and theme switching.
 
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+### Ethaaf
 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+An educational management platform where I built Vue 3 and TypeScript interfaces for student management, attendance controls, bulk operations and progress views. I also contributed Laravel business rules and API changes with Claude Code assistance.
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+## How I work
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+I use AI coding tools as part of my development workflow, including Claude Code. I often run several coding agents in separate Git worktrees so each has an isolated working environment.
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+I enjoy collaborating with other developers, solving practical product problems and expanding my backend skills.
 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+## Work with me
 
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+I'm open to remote frontend and suitable full-stack opportunities, and available to start immediately.
 
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-![Green Sock](https://img.shields.io/badge/green%20sock-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
+- **Independent opportunities:** [Connect on LinkedIn](https://www.linkedin.com/in/zeqri/).
+- **Freelance work and client feedback:** [View my Upwork profile](https://www.upwork.com/freelancers/zeqri).
